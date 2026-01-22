@@ -1,0 +1,14 @@
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\bin\Debug\net10.0\VectorDemo.exe
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\bin\Debug\net10.0\VectorDemo.deps.json
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\bin\Debug\net10.0\VectorDemo.runtimeconfig.json
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\bin\Debug\net10.0\VectorDemo.dll
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\bin\Debug\net10.0\VectorDemo.pdb
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\obj\Debug\net10.0\VectorDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\obj\Debug\net10.0\VectorDemo.AssemblyInfoInputs.cache
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\obj\Debug\net10.0\VectorDemo.AssemblyInfo.cs
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\obj\Debug\net10.0\VectorDemo.csproj.CoreCompileInputs.cache
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\obj\Debug\net10.0\VectorDemo.dll
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\obj\Debug\net10.0\refint\VectorDemo.dll
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\obj\Debug\net10.0\VectorDemo.pdb
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\obj\Debug\net10.0\VectorDemo.genruntimeconfig.cache
+C:\Users\VivoBook 15X\Desktop\Новая библиотека\VectorDemo\VectorDemo\obj\Debug\net10.0\ref\VectorDemo.dll
